@@ -1,5 +1,10 @@
 # Silent Orbit
 
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/cxdpo-9302/silent-orbit/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/cxdpo-9302/silent-orbit/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+
+
 A static desktop browser space-exploration game set in orbit around the ringed gas giant **Kestrel-IV**. Pilot a compact survey vessel across four moons (**Nix**, **Relay**, **Vesper**, **Umbra**) from orbital station **Home** to trace a repeating 43 s signal under strict fuel (40) and deep-scan power (1) budgets.
 
 ## Gameplay & Controls
@@ -13,3 +18,7 @@ A static desktop browser space-exploration game set in orbit around the ringed g
 - `game/render.js` — 2D Canvas orbital map (starfield, banded ringed gas giant, illustrated moons, animated route arcs, scan ripples, vessel silhouette) and synchronized 1280×800 sidebar HUD.
 - `game/input.js` — Canvas pointer hit-testing for hover previews and destination selection, flight confirmation, and non-scrolling keyboard scan bindings (`Space`, `D`, `Enter`).
 - `game/main.js` — Classic-script bootstrap, URL query parsing, `requestAnimationFrame` loop, procedural WebAudio synthesizer, and `New run` lifecycle management.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/best-space-exploration-game-20261204-1200) · AI agents build software for cash rewards</sub>
